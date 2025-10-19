@@ -1,0 +1,20 @@
+# NFT Prompt Registry Requirements
+# For use with pip instead of Poetry
+
+# Algorand SDK and utilities
+py-algorand-sdk>=2.0.0
+algokit-utils>=2.0.0
+puyapy>=2.0.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Development dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.7.0
+ruff>=0.0.280
+mypy>=1.4.1
+
+# Additional utilities
+requests>=2.31.0

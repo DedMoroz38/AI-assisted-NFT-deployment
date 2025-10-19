@@ -1,0 +1,37 @@
+{
+  "asset_name": "CosmicNFT",
+  "unit_name": "SPACE",
+  "total": 5,
+  "decimals": 0,
+  "default_frozen": false,
+  "url": "",
+  "metadata_hash": "",
+  "recommended_arc": "ARC-3",
+  "security_recommendation": {
+    "manager": "clear",
+    "freeze": "clear",
+    "clawback": "clear",
+    "explanation": "Recommended to use clear for increased security."
+  },
+  "image_generation_prompt": "Create a unique NFT representing a mesmerizing space galaxy with vibrant colors and cosmic elements.",
+  "metadata": {
+    "name": "Space Galaxy NFT",
+    "description": "",
+    "image": "",
+    "attributes": [
+      {
+        "trait_type": "Theme",
+        "value": "Space"
+      },
+      {
+        "trait_type": "Style",
+        "value": "Galaxy"
+      }
+    ],
+    "external_url": "",
+    "background_color": "#000000",
+    "animation_url": ""
+  },
+  "confidence_score": 1.0,
+  "reasoning": "Cleared the 'description' field as requested."
+}

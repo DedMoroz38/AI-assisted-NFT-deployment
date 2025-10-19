@@ -1,0 +1,13 @@
+[project]
+type = "contract"
+name = "nft-prompt-registry"
+
+[project.run]
+# Commands for running the project
+hello = "python -m smart_contracts.nft_prompt_registry.deploy_config"
+
+[project.deploy]
+command = "python -m scripts.deploy"
+
+[project.build]
+command = "algokit compile python smart_contracts/nft_prompt_registry/contract.py --output-arc32"

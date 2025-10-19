@@ -1,0 +1,9 @@
+{
+  "network": "testnet",
+  "app_id": 748019417,
+  "app_address": "KCXWJXCT5O3IZYINUSUDDUJ5BHIZ6KMXH56NSX27MOLB3UOTZ7TUTX2DMA",
+  "creator_address": "ITSEWGE5DEJZLFMHFRTHVNWJPLVQSOVXNM2RPXPLA35YA7EU3BJOGQNP4Y",
+  "transaction_id": "B46OWHOZ6MQ3CM2YY6K35GET53OCLJKXNLWNL2QMUHPFTB4WPFUQ",
+  "allow_update": false,
+  "allow_delete": false
+}
